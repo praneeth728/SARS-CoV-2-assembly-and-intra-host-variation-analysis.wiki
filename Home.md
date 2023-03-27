@@ -29,13 +29,11 @@ SRR23969618 </td>
   </tr>
 </table>
 
-|            | SRR23969430 |
-|------------|-------------|
-| geographic location | USA: California |
-| host | Homo sapiens |
-| host disease | COVID-19 |
-| host sex | female |
-| host age | 51 |
-
-
+| Sample ID   | Geographic location | Host         | Host disease | Host sex | Host age |
+|-------------|---------------------|--------------|--------------|----------|----------|
+| SRR23969430 | USA: California     | Homo sapiens | COVID-19     | female   | 51       |
+| SRR23969429 | USA: Michigan       | Homo sapiens | COVID-19     | female   | 55       |
+| SRR23969428 | USA: California     | Homo sapiens | COVID-19     | male     | 52       |
+| SRR23969427 | USA: Florida        | Homo sapiens | COVID-19     | male     | 68       |
+| SRR23969618 | USA: North Carolina | Homo sapiens | COVID-19     | female   | 25       |
 
