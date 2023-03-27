@@ -22,3 +22,8 @@ For this study I selected five SRA files of Illumina sequncing runs from same sa
 | SRR23969427 | USA: Florida        | Homo sapiens | COVID-19     | male     | 68       |
 | SRR23969618 | USA: North Carolina | Homo sapiens | COVID-19     | female   | 25       |
 
+- Download and install SRA toolkit from the below link:
+  https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
+- run `fasterq-dump --sra-acc <path_to_srr_file> -e <number_of_threads> -O <output_directory>`
+ as shown for your SRR files
+
