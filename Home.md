@@ -24,10 +24,5 @@ For this study I selected five SRA files of Illumina sequncing runs from same sa
 
 - Download and install SRA toolkit from the below link:
   https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
-- run 
-
-`fasterq-dump --sra-acc <path_to_srr_file> -e <number_of_threads> -O <output_directory>`
-
-
- as shown for your SRR files
+- run `fasterq-dump --sra-acc <path_to_srr_file> -e <number_of_threads> -O <output_directory>` as shown for your SRR files
 
