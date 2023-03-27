@@ -29,4 +29,13 @@ SRR23969618 </td>
   </tr>
 </table>
 
+|            | SRR23969430 |
+|------------|-------------|
+| geographic location | USA: California |
+| host | Homo sapiens |
+| host disease | COVID-19 |
+| host sex | female |
+| host age | 51 |
+
+
 
