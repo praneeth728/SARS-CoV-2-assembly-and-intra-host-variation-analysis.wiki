@@ -31,4 +31,4 @@ For this study I selected five SRA files of Illumina sequncing runs from same sa
 
 - run `fasterq-dump --sra-acc <path_to_srr_file> -e <number_of_threads> -O <output_directory>` as shown for your SRR files
 - All my reads are paired end reads you can see this in metadata section from ncbi for example see the link below
-https://www.ncbi.nlm.nih.gov/sra/SRX19774217[accn]( If the library was prepared as "PAIRED", then the reads have mate-pair ends.)
+https://www.ncbi.nlm.nih.gov/sra/SRX19774217[accn]
