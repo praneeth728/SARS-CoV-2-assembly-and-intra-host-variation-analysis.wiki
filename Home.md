@@ -35,3 +35,17 @@ done
 ` as shown for your SRR files
 - All my reads are paired end reads you can see this in metadata section from ncbi for example see the link below
 https://www.ncbi.nlm.nih.gov/sra/SRX19774217[accn]
+
+To compare the differences in variation from one country to other I also downloaded the fasta files from GISAID (Global Initiative on Sharing All Influenza Data) To download sequence data from GISAID, you need to register for a free account and agree to their terms of data use.
+
+Here's a step-by-step guide to download data from GISAID:
+
+Go to the GISAID website at https://www.gisaid.org/.
+If you already have an account, click on "Login" at the top right corner and enter your credentials. If you don't have an account, click on "Registration" and follow the instructions to create an account.
+Once logged in, click on "EpiCoV" in the top menu to access the SARS-CoV-2 data.
+Click on the "Search" tab in the EpiCoV interface.
+In the search bar, enter the GISAID ID (EPI_ISL_539714) and click the search icon (magnifying glass) or press Enter.
+The search result with the matching GISAID ID will appear below. Click on the checkbox next to the GISAID ID to select it.
+Click on "Download" in the bottom right corner.
+A window will appear with download options. Choose the file format you prefer (FASTA or VCF) and click "Download" to start the download process.
+Please note that the use of GISAID data is subject to their data access agreement, which includes crediting data contributors and maintaining data confidentiality. Make sure to follow these guidelines when using GISAID data
