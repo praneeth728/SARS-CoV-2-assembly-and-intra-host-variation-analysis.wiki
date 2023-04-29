@@ -60,3 +60,6 @@ Below are fasta file which are downloaded from GISAID
 | hCoV-19/India/TG-CCMB-GC42/2020  | EPI_ISL_528819 | 2020-05-30    | Asia / India / Telangana / Hyderabad | Human | Original | Nasopharyngeal and oropharyngeal swab |    | Illumina NovaSeq 6000   | Reference based |                                                                                   |              | B.1.1.326 | GR    | (N_R203K,NSP2_A507V,NS3_L46F,N_G204R,NSP3_S1285F,NSP12_P323L,Spike_D614G) |
 | hCoV-19/India/TG-CCMB-GC43/2020  | EPI_ISL_528820 | 2020-05-30    | Asia / India / Telangana / Hyderabad | Human | Original | Nasopharyngeal and oropharyngeal swab |    | Illumina NovaSeq 6000   | Reference based |                                                                                   |              | B.1.1.8   | GR    | (N_R203K,NS3_L46F,N_G204R,Spike_G1251V,NSP3_S1285F,NSP12_P323L,Spike_D614G,Spike_A520S) |
 | hCoV-19/India/TG-CCMB-GC9/2020    | EPI_ISL_528822 | 2020-05-23    | Asia / India / Telangana / Hyderabad | Human | Original | Nasopharyngeal and oropharyngeal swab |    | Illumina NovaSeq 6000   | Reference based |                                                                                   |              | B.1.1.306 | GR    | (N_R203K,NSP3_A994D,N_D401Y,N_G204R,NSP12_P323L
+
+
+
