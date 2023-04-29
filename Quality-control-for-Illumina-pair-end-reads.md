@@ -30,4 +30,7 @@ Install via Bioconda
 - Install Fastp using conda:`conda install fastp`
 or check the official site :https://github.com/OpenGene/fastp/tree/v0.23.2
 ![Fastp_installation ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Fastp_installation.png)
+
+After installing fastp I did triming on fastq files and then did fastqc and multiqc on those files below is my general statistcs for trimmed fastq files
+ 
  
