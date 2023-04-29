@@ -5,5 +5,13 @@ Quality control the FASTQ files using tools such as FastQC to ensure that the da
 After running fastqc and multiqc reports on the NCBI SRA datsets we get the general statistics as below
 ![Before Filtering Multiqc report ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Screenshot%202023-04-28%20115539.png)
 
-The GISAID datset are fasta files so we can not do fastqc and multiqc on the GISAID fasta file 
+The GISAID datset are fasta files so we can not do fastqc and multiqc on the GISAID fasta file
 
+We need to  map reads against the human genome (hg38) and filter out human reads so we nee to first need to download the hg38 reference genome using below 
+check for the latest refrence genome available before doing so
+
+wget ftp://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/GRCh38.primary_assembly.genome.fa.gz
+gunzip GRCh38.primary_assembly.genome.fa.gz
+
+
+ 
