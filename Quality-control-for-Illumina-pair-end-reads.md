@@ -14,5 +14,6 @@ check for the latest refrence genome available before doing so
 
 `gunzip GRCh38.primary_assembly.genome.fa.gz`
 
+![Downloded screen shot for refrence human genome ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/refrence_genome_screen_shot.png)
 
  
