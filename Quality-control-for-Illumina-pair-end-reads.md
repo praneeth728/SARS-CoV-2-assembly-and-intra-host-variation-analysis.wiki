@@ -23,8 +23,7 @@ If you have conda such as mini conda you can install fastp as below:
 Install via Bioconda
 - Make sure you have [Miniconda](https://docs.conda.io/en/latest/miniconda.html) or [Anaconda](https://www.anaconda.com/products/distribution) installed on your system.
 - Set up the Bioconda channel:
-
-  -`conda config --add channels defaults`
+  - `conda config --add channels defaults`
   - `conda config --add channels bioconda`
   - `conda config --add channels conda-forge`
 
