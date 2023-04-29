@@ -19,6 +19,8 @@ check for the latest refrence genome available before doing so
 To trim adapter sequences and low-quality bases from your reads, you can use tools like Trimmomatic (for Illumina reads) or Porechop (for Oxford Nanopore reads) and fastp
 
 If you have conda such as mini conda you can install fastp as below: 
+Install via Bioconda
+
 - Install Fastp using conda:`conda install fastp`
 or check the official site :https://github.com/OpenGene/fastp/tree/v0.23.2
 
