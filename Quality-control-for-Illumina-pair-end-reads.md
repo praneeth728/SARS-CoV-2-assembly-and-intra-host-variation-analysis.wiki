@@ -10,8 +10,9 @@ The GISAID datset are fasta files so we can not do fastqc and multiqc on the GIS
 We need to  map reads against the human genome (hg38) and filter out human reads so we nee to first need to download the hg38 reference genome using below 
 check for the latest refrence genome available before doing so
 
-wget ftp://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/GRCh38.primary_assembly.genome.fa.gz
-gunzip GRCh38.primary_assembly.genome.fa.gz
+`wget ftp://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_38/GRCh38.primary_assembly.genome.fa.gz`
+
+`gunzip GRCh38.primary_assembly.genome.fa.gz`
 
 
  
