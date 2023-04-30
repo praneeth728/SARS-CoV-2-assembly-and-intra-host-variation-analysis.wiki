@@ -26,6 +26,10 @@ For this study I selected five SRA files of Illumina sequncing runs from same sa
 - Download and install SRA toolkit from the below link:
   https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
 - set Prefetch will download to Current Directory when Public User Repository is set  `vdb-config --prefetch-to-cwd`
+- if `vdb-config --prefetch-to-cwd` is not working check for you default cwd for sra toolkit by using command `vdb-config -p`
+and replace it with destination directory in case of mine the default working directory is `<root>/student/pkandugula/ncbi/public</root> `
+so I replaced it with  `vdb-config -s /student/pkandugula/ncbi/public=/student/pkandugula/courses/bcb5250/sars_cov_2/sra_dir/new_illumina_pair_srr`
+
    - all your sra files be downloaded where you set this path
    - I downloaded the SRR files using this command `prefetch --option-file illumina_srr.txt`
 
