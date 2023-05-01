@@ -33,5 +33,5 @@ or check the official site :https://github.com/OpenGene/fastp/tree/v0.23.2
 
 After installing fastp I did triming on fastq files and then did fastqc and multiqc on those files below is my general statistcs for trimmed fastq files
 ![Trimmed_multiqc ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Doing_fastp_on_pair_end_reads.png)
-![Trimmed_multiqc ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Trimmed_multqc_image.png) 
+![Trimmed_multiqc ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Trimmed_mutliqc_report.png) 
  
