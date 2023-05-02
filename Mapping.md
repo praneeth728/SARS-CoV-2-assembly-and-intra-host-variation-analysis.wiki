@@ -37,4 +37,4 @@ After installing bwa do the following steps to filtered out the reads that map t
  - Filter out reads that map to hg38
  - Convert the filtered reads back to FASTQ format
 Below is the screenshot for the script which can be used to execute the above
-![filter_human_reads.sh](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/bwa_installation.png) 
+![filter_human_reads.sh](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/filter_human_reads.sh.png) 
