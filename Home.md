@@ -52,6 +52,8 @@ done
 ` as shown for your SRR files
 - All my reads are paired end reads you can see this in metadata section from ncbi for example see the link below
 https://www.ncbi.nlm.nih.gov/sra/SRX19774217[accn]
+After Downloading ex: India SRR files your directory should look something like below
+
 
 To compare the differences in variation from one country to other I also downloaded the fasta files from GISAID (Global Initiative on Sharing All Influenza Data) To download sequence data from GISAID, you need to register for a free account and agree to their terms of data use.
 
