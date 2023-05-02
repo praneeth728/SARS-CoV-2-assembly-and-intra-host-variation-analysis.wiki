@@ -3,7 +3,12 @@ Quality control the FASTQ files using tools such as FastQC to ensure that the da
 - run multiqc command as ` multiqc /input-directory-path -o /out-put-directory`
 
 After running fastqc and multiqc reports on the NCBI SRA datsets we get the general statistics as below
+
+For USA
 ![Before Filtering Multiqc report ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Before_triming_multiqc_report.png)
+
+For India
+![India_Multiqc_before_Triming ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/India_Multiqc_before_Triming.png)
 
 The GISAID datset are fasta files so we can not do fastqc and multiqc on the GISAID fasta file
 
