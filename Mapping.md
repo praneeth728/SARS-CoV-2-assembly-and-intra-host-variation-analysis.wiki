@@ -39,4 +39,4 @@ After installing bwa do the following steps to filtered out the reads that map t
 Below is the screenshot for the script which can be used to execute the above
 ![filter_human_reads.sh](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/filter_human_reads.sh.png) 
 Check for the quality again using fastqc and multiqc on filtered fastq files
- ![filter_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-)
+ ![filter_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Filtered_multiqc_report.png)
