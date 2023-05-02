@@ -23,6 +23,16 @@ For this study I selected five SRA files of Illumina sequncing runs from same sa
 | SRR23969427 | USA: Florida        | Homo sapiens | COVID-19     | male     | 68       |
 | SRR23969618 | USA: North Carolina | Homo sapiens | COVID-19     | female   | 25       |
 
+And here are the records from India:
+ 
+| Sample ID   | Geographic location | Host         | Host disease | Host sex | Host age |
+|-------------|---------------------|--------------|--------------|----------|----------|
+| SRR24068853 | India: Kolkata      | Homo sapiens | COVID-19     | male     | 83       |
+| SRR24068854 | India: Kolkata      | Homo sapiens | COVID-19     | male     | 43       |
+| SRR24068855 | India: Kolkata      | Homo sapiens | COVID-19     | male     | 77       |
+| SRR24068856 | India: Kolkata      | Homo sapiens | COVID-19     | male     | 57       |
+| SRR24068857 | India: Kolkata      | Homo sapiens | COVID-19     | male     | 49       |
+
 - Download and install SRA toolkit from the below link:
   https://github.com/ncbi/sra-tools/wiki/01.-Downloading-SRA-Toolkit
   - make sure to download and install the correct SRA toolkit based on your operating system to check which operating system your using `uname -a` 
