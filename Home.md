@@ -55,7 +55,7 @@ https://www.ncbi.nlm.nih.gov/sra/SRX19774217[accn]
 
 After Downloading ex: India SRR files your directory should look something like below
 
-![Downloaded_SRR_files](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/bwa_installation.png)
+![Downloaded_SRR_files](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Download_india_srr_files.png)
 To compare the differences in variation from one country to other I also downloaded the fasta files from GISAID (Global Initiative on Sharing All Influenza Data) To download sequence data from GISAID, you need to register for a free account and agree to their terms of data use.
 
 Here's a step-by-step guide to download data from GISAID:
