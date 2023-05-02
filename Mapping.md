@@ -45,5 +45,6 @@ keep the above aside for now so now we can continue with GISAID data
 - build the index file for the reference genome of SARS COVID fasta file as below
   - `bwa index EPI_ISL_402124.fasta`
 ![Indexing_SARS_covid_Refrence_Genome](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Indexing_SARS_covid_Refrence_Genome.png)
-keep the reads that map to the SARS-CoV-2 reference genome.
+keep the reads that map to the SARS-CoV-2 reference genome. follow the below script screen shot to do so
+![Map_filtered_reads_against_sars_cov2](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Indexing_SARS_covid_Refrence_Genome.png)
 
