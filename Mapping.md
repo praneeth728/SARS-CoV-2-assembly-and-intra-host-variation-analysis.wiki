@@ -48,5 +48,5 @@ keep the above aside for now so now we can continue with GISAID data
 keep the reads that map to the SARS-CoV-2 reference genome. follow the below script screen shot to do so
 ![Map_filtered_reads_against_sars_cov2](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Maping_filtered_reads_against_SARS_COV_2.png)
 I did fastqc and multiqc to check any difference after maping and filetering with sar cov refrence genome
-![Map_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra)
+![Map_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Map_multiqc_report.png)
 
