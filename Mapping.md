@@ -40,3 +40,7 @@ Below is the screenshot for the script which can be used to execute the above
 ![filter_human_reads.sh](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/filter_human_reads.sh.png) 
 Check for the quality again using fastqc and multiqc on filtered fastq files
  ![filter_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Filtered_multiqc_report.png)
+keep the above aside for now so now we can continue with GISAID data
+- download the reference genome of the sars covid2 virus from GISAID
+- build the index file for the reference genome of SARS COVID fasta file as below
+  - `bwa index EPI_ISL_402124.fasta`
