@@ -50,5 +50,5 @@ keep the reads that map to the SARS-CoV-2 reference genome. follow the below scr
 I did fastqc and multiqc to check any difference after maping and filetering with sar cov refrence genome
 ![Map_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Map_multiqc_report.png)
 India results:
-![Map_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Map_multiqc_report.png)
+![Map_multiqc_report](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/India_Multiqc_after_maping.png)
 
