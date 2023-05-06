@@ -7,5 +7,5 @@ After mapping with SARS-CoV-2 refrence genome you will get SAM files and convert
 
 script as follows:
 
-![Variation_analysis ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/Before_triming_multiqc_report.png)
+![Variation_analysis ](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/variant_calling.png)
 
