@@ -7,7 +7,7 @@ After mapping with SARS-CoV-2 refrence genome you will get SAM files and convert
 
 script as follows:
 
-`#!/bin/bash
+` #!/bin/bash
 
 # Set the reference SARS-CoV-2 genome and filtered reads directories
 REF_DIR="/student/pkandugula/courses/bcb5250/sars_cov_2/sra_dir/Refrence_SARS_COV2"
