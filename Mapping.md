@@ -1,5 +1,6 @@
 After trimming and checking the quality of those reads we can align the reads to human reference genome.
-Download the human reference genome (hg38):
+Download the human reference genome (hg38):Below is the general work flow
+![Allignment_flowchart](https://github.com/praneeth728/SARS-CoV-2-assembly-and-intra-host-variation-analysis/blob/main/wiki_images/flowchart1024_1.jpg)
 
 You can download the human reference genome (GRCh38) from the following sources:
 
